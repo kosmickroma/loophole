@@ -1,6 +1,10 @@
-# Loophole
+<p align="center">
+  <img src="assets/loophole-logo.png" alt="Loophole" width="460">
+</p>
 
-**Coding loops that don't circle.** Loophole is a small, growing library of agentic coding loops — reusable templates for driving AI models through real software work (fixing a bug, auditing a change, running a migration) with checkpoints that stop the loop from confidently shipping the wrong thing.
+<p align="center"><em>Coding loops that don't circle.</em></p>
+
+Loophole is a small, growing library of agentic coding loops — reusable templates for driving AI models through real software work (fixing a bug, auditing a change, running a migration) with checkpoints that stop the loop from confidently shipping the wrong thing.
 
 It's built on one idea:
 
