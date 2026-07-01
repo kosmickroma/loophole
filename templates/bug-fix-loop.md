@@ -25,7 +25,7 @@ Each step is a checkpoint. If a gate fails, you loop back — you don't push for
 
 Before anyone touches anything:
 
-- **Reproduce the symptom.** If you can't make it happen, you can't know when it's fixed. A bug you can't reproduce goes straight to the deep-dive.
+- **Reproduce the symptom.** If you can't make it happen, you can't know when it's fixed. A bug you can't reproduce goes straight to the deep-dive. Note that a reproduction is really *a test you can run* — and if one doesn't exist yet, writing that failing test is the first real work of the fix, not a formality. (Anchoring a repair loop on a real, runnable test drives the strongest reported repair results; quality drops sharply when the agent has to invent its own — test generation is the current bottleneck. [TDFlow, arXiv:2510.23761](https://arxiv.org/abs/2510.23761).)
 - **State the hypothesis explicitly** — and hold it loosely. "I think X is causing Y." Writing it down is what lets a later measurement *falsify* it.
 - **Decide the crew.** Cause obvious from reading? You may not need a deep-dive. Cause murky, intermittent, or surprising? You do.
 

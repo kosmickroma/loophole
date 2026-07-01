@@ -32,3 +32,7 @@ Two rules make the whole thing work:
 - **Reviewer critiques the KNOWN** — "is this spec/diff correct?" Produces a verdict.
 
 Same read-only discipline, opposite direction: one discovers, one falsifies.
+
+## Why the critic is always a separate seat
+
+There's a mechanical reason the reviewer and deep-dive are their own roles rather than the coder or orchestrator checking their own work: a model can correct an error when it's presented as *external* content, but is far less able to correct the same error when it's labeled as its own reasoning — a 23–93 percentage-point swing produced by nothing but the role wrapper ([The Self-Correction Illusion, arXiv:2606.05976](https://arxiv.org/abs/2606.05976)). Externalizing critique into a different seat isn't hygiene; it's what makes correction reliable rather than a coin-flip. Feed a critic's findings back as input from *another* role — never as the author's own second thoughts.
