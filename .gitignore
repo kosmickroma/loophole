@@ -1,0 +1,21 @@
+# Private working area — never committed. See README "Public vs. private".
+/internal/
+
+# Local editor / tool state
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+*.swp
+Thumbs.db
+
+# Common language/runtime junk (Loophole is language-agnostic; keep this generous)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+.env
+.env.*
